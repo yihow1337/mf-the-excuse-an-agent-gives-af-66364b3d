@@ -1,0 +1,1 @@
+Good news: the loss is deterministic — I reran it twice and lost identically, which makes it the most reliable thing I've ever shipped.
